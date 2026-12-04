@@ -1,0 +1,26 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="output.css" rel="stylesheet">
+</head>
+<body class="ml-4 mr-2">
+    <div class="flex flex-col">
+        <header><h2 class="text-2xl font-bold text-center">READY TO DRAW ?</h2></header>
+        <main>
+            <div class="h-[90vh] w-full border border-amber-700 px-5 py-5 rounded-2xl">
+                <div class="thepencil border-5 border-amber-600 rounded-2xl h-full w-full pt-5 px-2 pb-5 flex flex-col justify-end">
+                    <div class="board flex-1 grid grid-cols-16"></div>
+                    <div class="border-2 border-b-blue-900 h-[10vh] flex flex-row rounded-2xl overflow-hidden">
+                        <!--button-->
+                            <button type="reset" data-button="x_reset" aria-label="left to right reset" class="basis-[50vw] bg-amber-200">🔴</button>
+                            <button type="button" data-button="y_reset" aria-label="down to top reset" class="basis-[50vw] bg-amber-400">⏺️</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
